@@ -33,7 +33,7 @@ The objective is to transform operational data into actionable business insights
 ## Key Findings
 
 - Order fulfillment rate: 82.9%
-- Average unfulfilled orders: 7,469 per day
+- Unfulfilled orders during the analyzed 24-hour period: 7,469
 - Estimated annual turnover impact: 5.18 billion UZS
 - Projected monthly financial benefit: 727.8 million UZS
 
@@ -41,7 +41,12 @@ The objective is to transform operational data into actionable business insights
 
 ## Project Structure
 
-Coming soon...
+TezTaxi-Operational-Analytics/
+├── README.md
+├── sql/
+├── python/
+├── Reports/
+└── Presentation/
 
 ## Author
 
